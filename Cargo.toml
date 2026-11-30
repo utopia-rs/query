@@ -11,9 +11,9 @@
 
 [package]
 edition = "2024"
-rust-version = "1.97"
+rust-version = "1.100"
 name = "utopia-query"
-version = "0.1.0"
+version = "0.1.1"
 build = false
 publish = true
 autolib = false
